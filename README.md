@@ -6,7 +6,7 @@ FreshVision AI is a full-stack computer vision web application that identifies f
 
 ## Live Application
 
-- **Working Frontend URL:** https://ais-pre-pj37fx6iaf43ole3hkasxd-1052025025385.asia-east1.run.app
+- **Working Frontend URL:
 
 ## Features
 
