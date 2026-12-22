@@ -18,13 +18,40 @@ export const TopNav: React.FC<TopNavProps> = ({ activeTab, onSelectTab, onNewIns
   return (
     <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-sm border-b border-slate-200">
       <div className="max-w-[1360px] mx-auto px-6 h-16 flex items-center justify-between gap-8">
-        {/* Zone 1: Single-element brand wordmark */}
+        {/* Zone 1: Single-element brand lockup with logo mark */}
         <button
           type="button"
           onClick={() => onSelectTab('inspector')}
-          className="font-display text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 rounded-sm"
+          className="inline-flex items-center gap-2.5 font-display text-lg font-bold not-italic no-underline tracking-tight text-[#120f2b] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 rounded-sm"
         >
-          FreshVision AI
+          <svg
+            width="28"
+            height="28"
+            viewBox="0 0 32 32"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+            className="shrink-0"
+          >
+            <rect width="32" height="32" rx="8" fill="#120f2b" />
+            <path
+              d="M9 12.5V10.5C9 9.67157 9.67157 9 10.5 9H12.5M19.5 9H21.5C22.3284 9 23 9.67157 23 10.5V12.5M23 19.5V21.5C23 22.3284 22.3284 23 21.5 23H19.5M12.5 23H10.5C9.67157 23 9 22.3284 9 21.5V19.5"
+              stroke="#ffffff"
+              strokeWidth="1.6"
+              strokeLinecap="round"
+            />
+            <path
+              d="M11.5 20.5C11.5 15 15.2 11.2 21 11C20.8 16.8 17 20.5 11.5 20.5Z"
+              fill="#10b981"
+            />
+            <path
+              d="M12.5 19.5L18.2 13.8"
+              stroke="#120f2b"
+              strokeWidth="1.35"
+              strokeLinecap="round"
+            />
+          </svg>
+          <span>FreshVision AI</span>
         </button>
 
         {/* Zone 2: Clean single-line navigation links */}
