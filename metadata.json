@@ -1,0 +1,6 @@
+{
+  "name": "FreshVision AI",
+  "description": "Intelligent food freshness detection and quality inspection workbench with Grad-CAM visual explanations, EfficientNet-B0 architecture & training labs, and downloadable PDF/CSV inspection reports.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
